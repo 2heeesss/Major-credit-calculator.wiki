@@ -1,4 +1,4 @@
-<h1><a href="">:rocket: Major credit calculator :rocket:</a></h1>
+<h1><a href=""> 🎓 Major credit calculator</a></h1>
 <h1>:memo: 규칙</h1>
   <ul>
     <li><a href="https://github.com/2heeesss/Major-credit-calculator/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">컨벤션</a></li>
